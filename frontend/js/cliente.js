@@ -3,7 +3,7 @@
 import { imprimirTicket } from "./jspdf/pdf.js";
 import {mostrarMensaje,renderCarrito, mostrarCarrito, renderProductos, updateIcon} from "./render/carrito.js";
 
-export const urlBase = "https://autoserviciomc.onrender.com/"
+export const urlBase = "https://autoserviciomc.onrender.com"
 const infoResponse = document.querySelector('.info-response');
 
 
