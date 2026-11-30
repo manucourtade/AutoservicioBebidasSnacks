@@ -1,0 +1,54 @@
+<%# index.ejs: listado (GET /dashboard). Los datos vienen de res.render. include = partial reutilizable %>
+<!DOCTYPE html>
+<html lang="es">
+    <%- include("partials/head.ejs") %>    
+    <body>
+        
+        <%- include("partials/header.ejs") %>
+        
+        <main>
+            <%- include("partials/principalHeader.ejs") %>
+
+            <section class="contenedor-productos">
+                <%# SSR: EJS recorre la lista y genera una card por producto. Las etiquetas de salida escapan el HTML (evitan XSS) %>
+                <% listaProductos.forEach(prod => { %>
+
+                    <%# data-* lo lee get.js para filtrar en el buscador %>
+                    <div class="card-producto" data-id="<%= prod.id %>" data-name="<%= prod.name.toLowerCase() %>">
+                        <div class="card-img">
+                            <img src="<%= prod.image %>" alt="<%= prod.name %>">
+                        </div>
+
+                        <div class="card-texto">
+                            <h4 class="card-name"><%= prod.name %></h4>
+                            <p class="card-id">Id: <%= prod.id %></p>
+                            <p class="card-price">$ <%= prod.price %></p>
+                        </div>
+                    </div>
+
+                <% }) %>
+        </section>
+        <section class="info-response"></section>
+        
+        <div class="contenedor-excel">
+        
+            <%# Link a /export/products: descarga el .xlsx %>
+            <a id="btn-excel" href="/export/products">
+            <svg id="excel-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <path d="M14 2v6h6"/>
+            <path d="M8 13l4 6"/>
+            <path d="m12 13-4 6"/>
+            <path d="M14 13h3"/>
+            <path d="M14 17h3"/>
+            </svg>
+            xlsx</a>
+        </div>
+
+    </main>
+    
+    <%- include("partials/footer.ejs") %>
+    
+    <script src="/js/get.js" type="module"></script>
+</body>
+</html>

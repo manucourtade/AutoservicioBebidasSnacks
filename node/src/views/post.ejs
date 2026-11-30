@@ -1,0 +1,25 @@
+<%# post.ejs: alta de producto. La lógica está en public/js/crearProd.js %>
+<!DOCTYPE html>
+<html lang="es">
+<%- include("partials/head.ejs") %>    
+<body>
+    <%- include("partials/header.ejs") %>
+
+
+    <main>
+
+        <!-- Formulario POST product -->
+        <%- include("partials/formularioCrear.ejs") %>
+
+        <!-- MOSTRAR ERRORES -->
+        <section class="info-response"></section> 
+        
+    </main>
+
+    <footer>
+        <p>© 2026 Manuel Courtade - Franco Vilas. Todos los derechos reservados.</p>
+    </footer>
+    
+    <script src="/js/crearProd.js"  type="module"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="assets/favicon.ico" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css?family=Google+Sans:regular,500,600,700,italic,500italic,600italic,700italic" rel="stylesheet" />
+    <!-- type="module" permite import/export; defer espera a que cargue el HTML -->
+    <script src="js/logCliente.js" defer type="module"></script>
+    <title>Ingreso cliente - Autoservicio</title>
+</head>   
+<body class="body-cliente">
+    <header>
+        <div class="logo-contenedor">
+            <a href="cliente.html"><img src="assets/logo-autoservicio.png" alt="Logo autoservicio" id="logo"></a>
+            <p id="p-cliente">Autoservicio</p>
+        </div>
+
+        
+        <nav class="nav-bar">
+            <ul>
+                <li><button id="icon-mode"><svg xmlns="http://www.w3.org/2000/svg" enable-background="new 0 0 24 24" height="24" viewBox="0 0 24 24" width="24"><rect fill="none" height="24 " width="24"/><path fill="black" d="M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9c0-0.46-0.04-0.92-0.1-1.36c-0.98,1.37-2.58,2.26-4.4,2.26 c-2.98,0-5.4-2.42-5.4-5.4c0-1.81,0.89-3.42,2.26-4.4C12.92,3.04,12.46,3,12,3L12,3z"/></svg></button></li>
+                </ul>
+            </nav>
+
+    </header>
+
+    <main class="main-cliente">
+        <section class="contenedor-form-cliente">
+            <h1>¡Bienvenido! Ingrese su nombre <br> <span>Autoservicio</span></h1>
+            <form action="" class="formCliente">
+                <input type="text" placeholder="ej: Javier" id="nombreCliente">
+                <input type="submit" name="" id="btnIngresar" value="Ingresar">
+            </form>
+        </section>
+
+        <section class="info-response"></section>
+    </main>
+    
+    <footer>
+        <p>© 2026 Manuel Courtade - Franco Vilas. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>

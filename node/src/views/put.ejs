@@ -1,0 +1,48 @@
+<%# put.ejs: modificar producto. La lógica está en public/js/modificarProducto.js %>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modify Product</title>
+    <link rel="stylesheet" href="/css/style.css">
+
+    <link rel="shortcut icon" href="/assets/favicon.ico" type="image/x-icon">
+
+</head>
+<body>
+    <%- include("partials/header.ejs") %>
+
+
+
+    <main>
+        <section class="contenedor-busqueda">
+            <h2>Modificar producto</h2>
+            <form id="formId">
+                <label for="idProd" class="label-id">Id producto</label>
+                <input type="number" name="id" id="idProd" min="1" required>
+                <input type="submit" value="Consultar" class="btn btn-editar">
+            </form> 
+        </section>
+        
+        <section class="seccion-producto-encontrado">
+            <%# hidden hasta que el JS muestre el producto %>
+            <div class="contenedor-p-encontrado" hidden>
+            </div>
+            <div class="contenedor-form-encontrado"></div>
+
+        </section>
+
+        <section class="info-response"></section>
+
+
+
+
+    </main>
+
+    <footer>
+        <p>© 2026 Manuel Courtade - Franco Vilas. Todos los derechos reservados.</p>
+    </footer>
+        <script src="/js/modificarProducto.js"  type="module"></script>
+</body>
+</html>

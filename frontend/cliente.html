@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="assets/favicon.ico" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css?family=Google+Sans:regular,500,600,700,italic,500italic,600italic,700italic" rel="stylesheet" />
+    <!-- Scripts: el módulo propio y jsPDF por CDN (queda global en window.jspdf) -->
+    <script src="js/cliente.js" defer type="module"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <title>Inicio - Autoservicio</title>
+</head>   
+<body class="body-cliente">
+    <header>
+        <div class="logo-contenedor">
+            <a href="cliente.html"><img src="assets/logo-autoservicio.png" alt="Logo autoservicio" id="logo"></a>
+            <p id="p-cliente">Autoservicio</p>
+        </div>
+
+        
+        <nav class="nav-bar">
+            <ul>
+                <li><button id="carrito-logo"><svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"><path d="M0 0h24v24H0zm18.31 6l-2.76 5z" fill="none"/><path fill="currentColor" d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4h-.01l-1.1 2-2.76 5H8.53l-.13-.27L6.16 6l-.95-2-.94-2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg></button></li>
+                <li><button id="icon-mode"><svg xmlns="http://www.w3.org/2000/svg" enable-background="new 0 0 24 24" height="24" viewBox="0 0 24 24" width="24"><rect fill="none" height="24 " width="24"/><path fill="black" d="M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9c0-0.46-0.04-0.92-0.1-1.36c-0.98,1.37-2.58,2.26-4.4,2.26 c-2.98,0-5.4-2.42-5.4-5.4c0-1.81,0.89-3.42,2.26-4.4C12.92,3.04,12.46,3,12,3L12,3z"/></svg></button></li>
+                </ul>
+            </nav>
+
+    </header>
+
+        
+    <main class="main-cliente">
+        
+        <h1 class="nombre-cliente"></h1>
+                    
+        <section class="contenedor-form">
+            <!-- Radios de orden: cliente.js escucha el click y ordena según el id -->
+            <form class="ordenar-botones">
+                <input type="reset" value="Limpiar filtros" id="btn-reset">
+                <label for="A-Z">A-Z</label>
+                <input type="radio" class="ordenar" id="A-Z" name="orden">
+                
+                <label for="Z-A">Z-A</label>
+                <input type="radio" class="ordenar" name="orden" id="Z-A">
+                
+                <label for="expensive">Mas caros</label>
+                <input type="radio" class="ordenar" name="orden" id="expensive">
+
+                <label for="cheaper">Mas baratos</label>
+                <input type="radio" class="ordenar" name="orden" id="cheaper">
+                
+            </form>
+
+            <form id="formIdName">
+                <input type="text" name="prod" id="prod" placeholder="Buscar producto por NOMBRE">
+            </form>
+
+        </section>
+
+        <section class="info-response"></section>
+
+            <!-- Panel del carrito: se muestra/oculta con una clase CSS. La lista la dibuja carrito.js -->
+            <section class="pantalla-carrito">
+                <div class="carrito-contenido">
+                    <h3>Seccion carrito</h3>
+                    <ul id="lista-carrito"></ul>
+                </div>
+                <div>
+                    <p id="total-carrito"></p>
+                    <div class="botones-accion">
+    
+                        <button class="btn-imprimir">Imprimir Ticket</button>
+                        <button class="btn-vaciar">Vaciar carrito</button>
+                    </div>
+                </div>    
+            </section>
+
+            <!-- Acá se insertan las cards de productos con JS -->
+            <section class="contenedor-cliente">
+            </section>
+        
+    </main>
+    
+    <footer>
+        <p>© 2026 Manuel Courtade - Franco Vilas. Todos los derechos reservados.</p>
+        <a id="arrow-up" href="#"><svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24" style="border: 3px solid orange; border-radius: 50%;"><path d="M0 0h24v24H0z" fill="#FCBF49"/><path fill="#F4EFE3" d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z"/></svg></a>
+    </footer>
+
+    
+    
+</body>
+</html>

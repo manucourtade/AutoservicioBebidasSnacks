@@ -1,0 +1,34 @@
+<%# Form de alta: no tiene action, lo envía crearProd.js con fetch. Los name son las claves del JSON %>
+<!-- Formulario POST product -->
+        <section class="createProduct-container">
+
+            <h2>Crear producto</h2>
+
+            <form id="createProductForm" class="form form-fade">
+
+                <label for="categoryProd" class="label-form">Categoria</label>
+                <select name="category" id="categoryProd" required class="input-form">
+                    <option value="snack">Snack</option>
+                    <option value="drink">Bebida</option>
+                </select>
+
+                <label for="imageProd" class="label-form">Imagen</label>
+                <input type="text" name="image" id="imageProd" required class="input-form">
+
+                <label for="nameProd" class="label-form">Nombre</label>
+                <input type="text" name="name" id="nameProd" required class="input-form">
+
+                <label for="priceProd" class="label-form">Precio</label>
+                <input type="number" name="price" id="priceProd" min="1" required class="input-form">
+
+                <label for="activeProd" class="label-form">Disponible</label>
+                <select name="active" id="activeProd" class="input-form">
+                    <option value="1">Si</option>
+                    <option value="0">No</option>
+                </select>
+
+                <input type="submit" value="Crear producto" class="btn-crear" id="confirmar-creacion">
+
+            </form>
+
+        </section>
