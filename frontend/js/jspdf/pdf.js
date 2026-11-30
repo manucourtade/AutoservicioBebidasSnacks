@@ -183,7 +183,7 @@ export const registrarVenta = async (totalCarrito, fechaISO, idsProductos) => {
         if (response.ok) {
             console.log("Venta registrada", result.message);
             sessionStorage.removeItem('nombre');
-            window.location.href = "login.html"
+            window.location.href = "index.html"
         
         } else {
             console.error(result);
