@@ -9,9 +9,11 @@ const {database} = environments;
 // Se usa la versión /promise para poder hacer `await connection.query(...)`.
 const connection = mysql2.createPool({
     host: database.host,
+    port: database.port,
     database: database.name,
     user: database.user,
-    password: database.password
+    password: database.password,
+    ssl: { minVersion: "TLSv1.2", rejectUnauthorized: true }
 })
 
 export default connection;

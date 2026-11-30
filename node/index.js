@@ -68,5 +68,5 @@ app.get("/", (req, res) => {
 
 // Levanta el servidor en el puerto del .env
 app.listen(puerto, () => {
-    console.log(`Servidor corriendo en http://localhost:${puerto}`)
+    console.log(`Servidor corriendo en https://autoserviciomc.onrender.com/`)
 });
