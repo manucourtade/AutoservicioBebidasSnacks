@@ -34,6 +34,7 @@ body {
 /* HEADER */
 header {
     position: fixed;
+    justify-content: space-between;
     top: 0;
     z-index: 20;
     display: flex;
@@ -946,9 +947,6 @@ footer.footer-dark {
 
 
 @media  screen and (max-width: 768px) {
-    header {
-        justify-content: space-between;
-    }
 
     h1 {
         padding: 15px;
